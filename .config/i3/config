@@ -33,7 +33,10 @@ exec --no-startup-id dex --autostart --environment i3
 
 # xss-lock grabs a logind suspend inhibit lock and will use i3lock to lock the
 # screen before suspend. Use loginctl lock-session to lock your screen.
-exec --no-startup-id xss-lock --transfer-sleep-lock -- i3lock --nofork
+exec --no-startup-id xset s off -dpms
+exec --no-startup-id xss-lock --transfer-sleep-lock -- i3lock --nofork -c 1d2021
+# bloqueia aos 10 min e desliga o monitor 5 min depois; não dispara com som a tocar nem em ecrã inteiro
+exec --no-startup-id xidlehook --not-when-fullscreen --not-when-audio --timer 600 'loginctl lock-session' '' --timer 300 'xset dpms force off' ''
 
 # NetworkManager is the most popular way to manage wireless networks on Linux,
 # and nm-applet is a desktop environment-independent system tray GUI for it.
