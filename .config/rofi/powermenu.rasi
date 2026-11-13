@@ -1,0 +1,26 @@
+/*****----- Power Menu (herda o tema do drun em config.rasi) -----*****/
+@import "~/.config/rofi/config.rasi"
+
+window {
+    width:                       300px;
+}
+mainbox {
+    children:                    [ "inputbar", "message", "listview" ];
+}
+inputbar {
+    children:                    [ "textbox-prompt-colon", "prompt" ];
+}
+textbox-prompt-colon {
+    str:                         "";
+    vertical-align:              0.5;
+    padding:                     0px 6px 0px 0px;
+}
+prompt {
+    vertical-align:              0.5;
+}
+listview {
+    lines:                       6;
+}
+element-text {
+    horizontal-align:            0.0;
+}

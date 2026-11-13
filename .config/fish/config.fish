@@ -24,7 +24,6 @@ export PKG_CONFIG_PATH="/usr/lib/pkgconfig"
 
 source $XDG_CONFIG_HOME/fish/aliasrc
 
-
 #fish_default_key_bindings
 fish_vi_key_bindings
 set fish_cursor_insert block
